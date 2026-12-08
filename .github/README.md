@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-transcribe-streaming`](https://www.npmjs.com/package/@aws-sdk/client-transcribe-streaming/v/3.1185.0).
+[`@aws-sdk/client-transcribe-streaming`](https://www.npmjs.com/package/@aws-sdk/client-transcribe-streaming/v/3.1186.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-transcribe-streaming - [https://cloud-sdk-builds.github.io/?sdk=client-transcribe-streaming](https://cloud-sdk-builds.github.io/?sdk=client-transcribe-streaming)
-- @aws-sdk/client-transcribe-streaming v3.1185.0 - [https://cloud-sdk-builds.github.io/?sdk=client-transcribe-streaming&version=3.1185.0](https://cloud-sdk-builds.github.io/?sdk=client-transcribe-streaming&version=3.1185.0)
+- @aws-sdk/client-transcribe-streaming v3.1186.0 - [https://cloud-sdk-builds.github.io/?sdk=client-transcribe-streaming&version=3.1186.0](https://cloud-sdk-builds.github.io/?sdk=client-transcribe-streaming&version=3.1186.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1185.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1186.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-THSka7nw4OKjLviy2CHEAa28gw/z0y7vti/9djlrmKUWqJysZbZ9qg3BoX5/C/MC
+sha384-I7MDg+9+e1EH82tU4JvPm627WDmKpqNOf3tkqUSqDrSzsDRhTliVCFx3T3eHth+0
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-transcribe-streaming": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1185.0/index.min.mjs"
+            "@aws-sdk/client-transcribe-streaming": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1186.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1185.0/index.min.mjs": "sha384-THSka7nw4OKjLviy2CHEAa28gw/z0y7vti/9djlrmKUWqJysZbZ9qg3BoX5/C/MC"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1186.0/index.min.mjs": "sha384-I7MDg+9+e1EH82tU4JvPm627WDmKpqNOf3tkqUSqDrSzsDRhTliVCFx3T3eHth+0"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-transcribe-streaming": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1185.0/index.min.mjs"
+                        "@aws-sdk/client-transcribe-streaming": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1186.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1185.0/index.min.mjs": "sha384-THSka7nw4OKjLviy2CHEAa28gw/z0y7vti/9djlrmKUWqJysZbZ9qg3BoX5/C/MC"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-transcribe-streaming@3.1186.0/index.min.mjs": "sha384-I7MDg+9+e1EH82tU4JvPm627WDmKpqNOf3tkqUSqDrSzsDRhTliVCFx3T3eHth+0"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1185.0`)
+* Always pin to a specific version (`@3.1186.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-transcribe-streaming/blob/refs/tags/3.1185.0/LICENSE
+https://github.com/cloud-sdk-builds/client-transcribe-streaming/blob/refs/tags/3.1186.0/LICENSE
 ```
 
 ---
